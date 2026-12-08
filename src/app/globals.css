@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-emerald: #145a45;
+  --color-cream: #f7f3e9;
+  --color-gold: #c6a15b;
+  --color-charcoal: #252a27;
+  --color-paper: #fcfbf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-charcoal);
+  font-family: Inter, Arial, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.font-arabic {
+  font-family: Amiri, "Noto Naskh Arabic", "Times New Roman", serif;
+  line-height: 1.8;
+}
+
+[dir="rtl"] {
+  text-align: right;
+}
+
+.book-cover-pattern {
+  background-image:
+    radial-gradient(ellipse at center, transparent 38%, rgba(255,255,255,.14) 39%, transparent 40%),
+    linear-gradient(135deg, rgba(255,255,255,.10), transparent 45%);
+}
+
+::selection {
+  background: rgba(198, 161, 91, .28);
+}
